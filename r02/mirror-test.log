@@ -1,0 +1,5 @@
+{'rows': 0, 'bytes': 0, 'unsealed': 0, 'pending': 0}
+{'events': Counter({'price_change': 12325, 'usable': 11341, 'book_aged': 1229, 'stale': 1225, 'book': 110, 'last_trade_price': 86, 'best_bid_ask': 48, 'duplicate_frame': 9, 'gap': 1, 'new_market': 1}), 'log': Counter({'frame': 12567, 'market': 3, 'connected': 3, 'restored': 3, 'boundary': 3, 'start': 1, 'resolution': 1, 'test_disconnect': 1, 'disconnect': 1, 'stop': 1}), 'bytes': 2247557}
+{'rows': 12584, 'bytes': 2247557, 'unsealed': 0, 'pending': 1}
+{'events': Counter({'usable': 7252, 'price_change': 7142, 'book': 48, 'last_trade_price': 47, 'best_bid_ask': 16, 'duplicate_frame': 5, 'book_aged': 1, 'gap': 0, 'stale': 0}), 'log': Counter({'frame': 7252, 'start': 1, 'market': 1, 'connected': 1, 'restored': 1, 'boundary': 1, 'stop': 1}), 'bytes': 1276990}
+{'rows': 19842, 'bytes': 3524547, 'unsealed': 0, 'pending': 1}

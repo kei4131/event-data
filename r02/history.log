@@ -1,0 +1,6 @@
+BTC 235 raw, unknown, negative, over 2s, median ms, max ms (12776201, 0, 2012, 360921, 131.0, 104511)
+999 raw, unknown, negative, over 2s, median ms, max ms (1863700, 0, 0, 5, 51.0, 75786)
+12 quote_age_ms raw, unknown, negative, over 2s, median ms, max ms (273372, 52, 0, 122096, 26.0, 322661)
+12 book_age_ms raw, unknown, negative, over 2s, median ms, max ms (273372, 0, 0, 51788, 10.0, 59940)
+188 quote_age_ms raw, unknown, negative, over 2s, median ms, max ms (11390, 0, 0, 4612, 14.0, 207436)
+188 book_age_ms raw, unknown, negative, over 2s, median ms, max ms (11390, 0, 0, 1412, 6.0, 18445)
