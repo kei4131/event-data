@@ -1,0 +1,6 @@
+wh slots missing stamp_delay_p50 age_known age_p50 age_p99 stale negative valid_single
+(8119200, 594251, 59.0, 0, None, None, None, None, 7488765)
+estrada slots missing stamp_delay_p50 age_known age_p50 age_p99 stale negative valid_single
+(2635200, 635524, 164.0, 1999676, 127.0, 3361, 46602, 472, 1858945)
+pred slots missing stamp_delay_p50 age_known age_p50 age_p99 stale negative valid_single
+(172800, 448, 30.0, 172352, 47.0, 98, 0, 0, 152513)
