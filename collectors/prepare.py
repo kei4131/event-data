@@ -29,13 +29,13 @@ db.sql("create table trade_map as select id market_id,t,unnest([up,down]) token_
 show(f"""select source,count(*),countif(timestamp_ms=0),count(t),countif(timestamp_ms>=t*1000 and timestamp_ms<(t+300)*1000),countif(side='BUY') from '{root}/ticks.parquet' left join trade_map using(market_id,token_id,outcome) group by all""")
 db.sql(f"""copy (with agg as (
  select ts_ms//1000 sec,market_id, outcome='Up' u,
- max((ts_ms%1000)*1000000000000 + round(best_ask*1000)::bigint*1000000000 +
+ max((ts_ms%1000)*2000000000000 + round(best_ask*1000)::bigint*1000000000 +
  round(best_bid*1000)::bigint*1000000 + 999999-least(999999, floor(best_ask_size*100+0.0001)::bigint)) v,
  count(*) n,min(token_id) lo,max(token_id) hi
  from '{root}/orderbook.parquet'
  where best_ask between 0 and 1 and best_bid between 0 and 1 and best_ask_size>=0
  group by all)
- select t,sec-t k,u,v//1000000000000 ms,v//1000000000%1000 a,v//1000000%1000 b,999999-v%1000000 z,n,
+ select t,sec-t k,u,v//2000000000000 ms,v//1000000000%2000 a,v//1000000%1000 b,999999-v%1000000 z,n,
  lo=hi and lo=if(u,up,down) ok
  from agg join gamma on id=market_id and sec>=t and sec<t+300
  order by t,k,u) to '{root}/seconds.parquet' (format parquet)""")
