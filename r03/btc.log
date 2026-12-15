@@ -1,0 +1,19 @@
+spot 5443200 missing 0 no prints 715900
+182 matched, complete, start and end proxy absolute error median USD 13532 13295 23.509755000006407 23.62267999998585
+spring complete, proxy ties, mismatch vs official 13530 16 483
+winter complete, proxy ties, mismatch vs official 4392 1 539
+pred complete, proxy ties, mismatch vs official 288 0 1
+instant rows, negative lag, lag ms p50/p99, missing seconds 86399 0 [923.0, 1590.020000000004] 1
+instant both endpoints, payout disagreements 287 38
+instant start numeric reference, abs diff>1e-5 288 288
+instant end numeric reference, abs diff>1e-5 0 0
+pm rows, negative lag, lag ms p50/p99, missing seconds 86399 0 [999.0, 1661.020000000004] 1
+pm both endpoints, payout disagreements 287 0
+pm start numeric reference, abs diff>1e-5 288 0
+pm end numeric reference, abs diff>1e-5 0 0
+pred rows, negative lag, lag ms p50/p99, missing seconds 86233 0 [962.0, 1577.0] 167
+pred both endpoints, payout disagreements 281 0
+pred start numeric reference, abs diff>1e-5 285 0
+pred end numeric reference, abs diff>1e-5 284 0
+instant 17276 2026-03-27T00:00:00Z 2026-06-15T23:55:00Z 0
+60s TWAP 4692 2026-08-07T11:00:00Z 2026-12-13T23:55:00Z 4392

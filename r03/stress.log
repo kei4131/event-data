@@ -1,0 +1,11 @@
+{'rows': 42112, 'bytes': 7427459, 'unsealed': 0, 'pending': 0}
+{'frames': 42090, 'exact_repeats': 16, 'price_messages': 41436, 'entries': 83970, 'two_leg_mirrors': 41025}
+full
+bytes plain gzip1 gzip9 zstd3 zstd6 65122335 7394775 5886637 5780721 5642099
+causal
+bytes plain gzip1 gzip9 zstd3 zstd6 43739219 4815289 3756716 3805736 3619502
+derived
+bytes plain gzip1 gzip9 zstd3 zstd6 27822886 3117086 2586402 2558030 2514654
+single pass compressed raw and index 3392661 24709
+{'rows': 126336, 'bytes': 10252238, 'unclosed_sessions': 0, 'pending': 0, 'tip': 'a3ed7fd9659fc9ea015831fcaecfd140984435c1a3333f10261b3d54380e51de'}
+stress raw rows 126336 bytes 10252238

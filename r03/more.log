@@ -1,0 +1,10 @@
+trades.zip https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2026-12-09.zip 200 49844932 0a69261e3c1cd26c773a6330236665393d69deca7b8015ee3fbb2abb4f3b3bec
+twap https://data.chain.link/streams/btc-usd-twap-60s-streams 403 59 f6851425c650a8a093c92fd74ce2868c3d15b5cc026cb59ddd077528a6945203
+kag https://www.kaggle.com/api/v1/datasets/list?search=predict.fun 200 3190 d2ff6c0120645ffbf2d0f7d00d79935867df513dd45da2841a584aaf87bc0cbb
+zen https://zenodo.org/api/records?q=%22predict.fun%22 200 20920 af368d19fe471b9183ee91633931d7e753ed73cf534c293c6e875ccf3aa005c8
+gater https://api.github.com/search/repositories?q=gate+event+contracts+orderbook 200 55 4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f
+pfweb https://api.github.com/search/repositories?q=%22predict.fun%22+historical 200 55 4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f
+pfagg https://huggingface.co/api/datasets?search=outcometick 200 2 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+pfg https://api.github.com/repos/outcometick/predict.fun-data-samples/git/trees/main?recursive=1 200 2633 cc73fb87e841d27f17872e37d9934265b8e248ee2d498830d8cd1668116fe1ab
+gateinfo https://www.gate.com/announcements/article/103321 403 3 d26eae87829adde551bf4b852f9da6b8c3c2db9b65b8b68870632a2db5f53e00
+prints, first/last microsecond 7170179 b'1796774400049637' b'1796860799735997'

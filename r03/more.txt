@@ -1,0 +1,9 @@
+trades.zip https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2026-12-09.zip
+twap https://data.chain.link/streams/btc-usd-twap-60s-streams
+kag https://www.kaggle.com/api/v1/datasets/list?search=predict.fun
+zen https://zenodo.org/api/records?q=%22predict.fun%22
+gater https://api.github.com/search/repositories?q=gate+event+contracts+orderbook
+pfweb https://api.github.com/search/repositories?q=%22predict.fun%22+historical
+pfagg https://huggingface.co/api/datasets?search=outcometick
+pfg https://api.github.com/repos/outcometick/predict.fun-data-samples/git/trees/main?recursive=1
+gateinfo https://www.gate.com/announcements/article/103321

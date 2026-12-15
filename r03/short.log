@@ -1,0 +1,7 @@
+{'events': Counter({'usable': 20492, 'price_change': 20215, 'book': 98, 'last_trade_price': 91, 'best_bid_ask': 90, 'duplicate_frame': 16, 'book_aged': 2, 'gap': 0, 'stale': 0, 'foreign': 0}), 'log': Counter({'frame': 20492, 'market': 2, 'connected': 2, 'restored': 2, 'boundary': 2, 'start': 1, 'test_disconnect': 1, 'stop': 1}), 'bytes': 1635396}
+{'rows': 20503, 'bytes': 1647715, 'unclosed_sessions': 0, 'pending': 1, 'tip': '84e4447d51c87ab948999176e3b6f678cf3a023f52b4e0504db467ef98936d91'}
+{'events': Counter({'usable': 11528, 'price_change': 11280, 'book': 110, 'last_trade_price': 73, 'best_bid_ask': 66, 'book_aged': 1, 'duplicate_frame': 1, 'gap': 0, 'stale': 0, 'foreign': 0}), 'log': Counter({'frame': 11528, 'start': 1, 'market': 1, 'connected': 1, 'restored': 1, 'boundary': 1, 'stop': 1}), 'bytes': 929090}
+{'rows': 32037, 'bytes': 2583657, 'unclosed_sessions': 0, 'pending': 1, 'tip': '7f47b46f2acb3ae784c745460d05c2301b5efce566345555dd265cf4a14113fb'}
+{'frames': 32020, 'exact_repeats': 17, 'price_messages': 31495, 'entries': 63830, 'two_leg_mirrors': 31252}
+raw,index,derived 2564486 19171 1752873
+{'rows': 32038, 'bytes': 2584236, 'unclosed_sessions': 0, 'pending': 0, 'tip': '60f1e16473f11c8e0cb7d3fec8308b475238ae641dbc7656a5ce290ca3e068ca'}
