@@ -1,0 +1,1 @@
+R04 固定继承 6e2f9f72f1a3b6e499d80ccdb2a579287938b6c1 的 r02/inputs.sha256、r03/inventory.log、checks.log 及 r01/files.json。只读 wh、estrada、pred、官方支付、spot、pm、instant、pred 接收流。无新增交易数据。决策秒 k 结束为 D=T+k+1，交易所最后秒 D−2，起点 T−1，长短收益 5/30/120 秒、30/300 秒 RMS、60 秒尾均值、剩余时间、起点距离、已知均价贡献。盘口只读当前及此前五秒同侧，禁止补缺。
