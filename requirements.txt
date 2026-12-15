@@ -1,0 +1,4 @@
+duckdb==2.0.1
+pandas==2.2.3
+requests==2.34.2
+numpy==2.3.5
