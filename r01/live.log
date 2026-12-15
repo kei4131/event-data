@@ -1,0 +1,6 @@
+UTC start 1797327300 0x0164d4d22b8f525415032e3228c3677da9000000000000000000000000000000
+200 323 ['market', 'asset_id', 'timestamp', 'hash', 'bids', 'asks', 'min_order_size', 'tick_size', 'neg_risk', 'last_trade_price', 'version'] 1797327346096 [{'price': '0.39', 'size': '1400.32'}]
+200 301 ['market', 'asset_id', 'timestamp', 'hash', 'bids', 'asks', 'min_order_size', 'tick_size', 'neg_risk', 'last_trade_price', 'version'] 1797327346390 [{'price': '0.62', 'size': '2818.352257'}]
+book ['market', 'asset_id', 'timestamp', 'hash', 'bids', 'asks', 'tick_size', 'event_type', 'last_trade_price', 'version'] 1797327347443 1797327347508
+price_change ['market', 'price_changes', 'timestamp', 'event_type'] 1797327347452 1797327347508
+last_trade_price ['market', 'asset_id', 'price', 'size', 'fee_rate_bps', 'side', 'timestamp', 'event_type', 'transaction_hash'] 1797327348538 1797327348593
